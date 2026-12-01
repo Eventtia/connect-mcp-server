@@ -17,6 +17,7 @@
 
 <p align="center">
   <a href="https://glama.ai/mcp/connectors/com.eventtia/connect"><img src="https://glama.ai/mcp/connectors/com.eventtia/connect/badges/score.svg" alt="Eventtia MCP connector on Glama"></a>
+  <a href="https://launchmcp.co/mcp/servers/eventtia-tech/eventtia-mcp-server?utm_source=badge&utm_medium=referral" target="_blank" rel="nofollow noopener noreferrer"><img src="https://launchmcp.co/featured-badge.png?v=1" alt="Featured on Launch MCP" width="200" height="52" /></a>
 </p>
 
 ---
