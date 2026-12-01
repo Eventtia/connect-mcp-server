@@ -15,6 +15,10 @@
   <a href="mailto:info@eventtia.com">Support</a>
 </p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/com.eventtia/connect"><img src="https://glama.ai/mcp/connectors/com.eventtia/connect/badges/score.svg" alt="Eventtia MCP connector on Glama"></a>
+</p>
+
 ---
 
 ## Overview
